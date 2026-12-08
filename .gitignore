@@ -1,0 +1,30 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Dataset and large model files
+data/
+models/*.keras
+models/*.h5
+
+# Private prediction history
+history/predictions.json
+
+# Backup files
+app_backup.py
+app_backup_final.py
+
+# Secrets
+.env
+.env.*
+
+# Editor and system files
+.vscode/
+.keras/
+.DS_Store
+Thumbs.db
